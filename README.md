@@ -21,6 +21,14 @@ This project looks at four years of retail sales data (2014-2017), covering Offi
 - The Consumer segment drives the most sales and profit overall
 - Technology products have the highest return rates
 
+## Recommendations
+
+- Invest more in Technology, since it delivers the strongest sales and profit margins
+- Review discount strategy for Furniture to protect profitability
+- Focus marketing and distribution efforts on the South region to close the performance gap
+- Prioritize the Consumer segment with loyalty and retention offers
+- Improve product quality and support for Technology items to reduce returns
+
 ## Files
 
 - `data/Retail Sales Data.xlsx` - the source sales, order, and returns dataset
