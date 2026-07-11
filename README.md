@@ -1,31 +1,30 @@
-# Alpha Stores Sales Analytics
+# Sales Analytics
 
-A Power BI analysis of Alpha Stores' sales, profit, and returns data, exploring performance across products, regions, states, and customer segments to surface data-driven business recommendations.
+A Power BI dashboard analyzing a store's sales, profit, and returns data across products, regions, and customer segments.
 
 ## Overview
 
-Alpha Stores sells Office Supplies, Technology, and Furniture across the US. This project analyzes four years of transactional data (2014-2017) to understand what's driving sales and profit, where performance is weak, and what actions the business should take.
+This project looks at four years of retail sales data (2014-2017), covering Office Supplies, Technology, and Furniture categories, to understand what's driving sales and profit and where performance is weak.
 
 ## Method
 
-- Data cleaned and modeled from the Alpha Stores dataset in Power BI
-- Interactive dashboards built across product, regional, state, and customer segment dimensions
-- Returns data linked to orders (via Order ID) to analyze return trends
+- Data cleaned and modeled in Power BI
+- Dashboards built across product, regional, state, and customer segment views
+- Returns linked to orders to analyze return trends
 - DAX measures used for profit rate, return rate, and year-over-year comparisons
 
 ## Key Findings
 
-- **Technology** is the top-performing category by both sales (~$840K) and profit (~$150K, 17.4% profit rate), while **Furniture** has the weakest profit rate (2.49%) due to heavy discounting
-- **West** and **East** are the strongest regions; **South** consistently underperforms
-- **California, New York, and Texas** are the top revenue-generating states, mirroring major US economic hubs
-- The **Consumer** segment drives the most sales and profit across all product categories and years
-- Sales volume is led by low-cost, high-frequency items (e.g. Staples), while top revenue comes from higher-value Technology products (e.g. Canon imageCLASS copier)
-- **Technology** products have the highest return rates, while **Office Supplies** has the highest return volume
+- Technology is the top category for sales and profit; Furniture has the weakest profit margin
+- West and East regions perform best; South consistently lags behind
+- California, New York, and Texas are the top revenue states
+- The Consumer segment drives the most sales and profit overall
+- Technology products have the highest return rates
 
 ## Files
 
-- `data/Alpha Stores Data Set.xlsx` - the source sales, order, and returns dataset
-- `powerbi/Assignment.pbix` - the interactive Power BI dashboard (open in Power BI Desktop)
+- `data/Retail Sales Data.xlsx` - the source sales, order, and returns dataset
+- `powerbi/Dashboard.pbix` - the interactive Power BI dashboard (open in Power BI Desktop)
 
 ## Tools
 
